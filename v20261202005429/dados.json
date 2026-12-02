@@ -1,0 +1,11 @@
+{
+ "id": "v20261202005429",
+ "tema": "Um pacote sem remetente chega todo dia às 7h na porta da mesma casa",
+ "estilo": "suspense",
+ "titulo": "",
+ "legenda": "",
+ "falas": [],
+ "criado": "2026-12-02T00:55:33",
+ "status": "erro",
+ "erro": "historia: A chave da IA do Google foi recusada. Crie uma chave nova no Google AI Studio e cole no app (Conta > Ligar o robô)."
+}
